@@ -27,14 +27,14 @@ Electronics and Communication Engineer working on embedded Linux, edge AI, auton
 
 ## Robotics and automation
 
-- **Autonomous pick-and-place robot arm:** based on the open-source BCN3D Moveo, with camera-based part detection
+- **[Autonomous pick-and-place robot arm](https://github.com/muozka/moveo-pick-and-place):** based on the open-source BCN3D Moveo, with camera-based part detection
 - **Servo robot arm:** multi-axis control
 - **Prosthetic hand:** soft robotics design
 - **Mechatronics automation software:** control and monitoring with C# Windows Forms
 
 ## Software, web and mobile
 
-- **School management system:** duty rosters, attendance and homework tracking (FastAPI, React, Firebase)
+- **[School management system](https://github.com/muozka/school-management-system):** duty rosters, attendance and homework tracking (FastAPI, React, Firebase)
 - **Ozka IPTV Player:** playlist player for Android and iOS (Flutter)
 - **Face recognition app:** face detection and recognition in Python
 - **Restaurant websites:** TypeScript and Vite
@@ -47,4 +47,4 @@ Electronics and Communication Engineer working on embedded Linux, edge AI, auton
 
 ---
 
-Source code for projects without a link is not public.
+Source code for the school management system and for projects without a link is not public.
