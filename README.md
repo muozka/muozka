@@ -1,48 +1,50 @@
-# Merhaba, ben Murat Özkarabaş
+English | [Türkçe](README.tr.md)
 
-Elektronik ve Haberleşme Mühendisiyim. Gömülü Linux, edge AI, otonom sistemler ve robotik üzerine çalışıyorum.
+# Hi, I'm Murat Özkarabaş
 
-## Öne çıkanlar
+Electronics and Communication Engineer working on embedded Linux, edge AI, autonomous systems and robotics.
 
-| Proje | Kısaca | Teknolojiler |
+## Highlights
+
+| Project | Summary | Technologies |
 |---|---|---|
-| [IMX708 kamera sürücüsü](https://github.com/muozka/gemstone-o1-imx708) | Raspberry Pi Camera Module 3'ün TI AM67A kartına uyarlanması, 60 fps | C, Linux Kernel, V4L2 |
-| [Gerçek zamanlı plaka tanıma](https://github.com/muozka/challenge-01/tree/main/takimlar/gok-vatan) | T3 Gemstone Challenge için takım projesi ([video](https://www.youtube.com/watch?v=-bf9hNGwqLU)) | Python, YOLOv8, TI TIDL |
-| [Otonom plaka takip İHA'sı](https://github.com/muozka/tsodrone) | TEKNOFEST 2026 için takım projesi (bağlantı erken sürüme gider) | Raspberry Pi, Pixhawk, MAVLink |
+| [IMX708 camera driver](https://github.com/muozka/gemstone-o1-imx708) | Raspberry Pi Camera Module 3 ported to a TI AM67A board, 60 fps | C, Linux Kernel, V4L2 |
+| [Real-time license plate recognition](https://github.com/muozka/challenge-01/tree/main/takimlar/gok-vatan) | Team project for the T3 Gemstone Challenge ([video](https://www.youtube.com/watch?v=-bf9hNGwqLU)) | Python, YOLOv8, TI TIDL |
+| [Autonomous plate-tracking UAV](https://github.com/muozka/tsodrone) | Team project for TEKNOFEST 2026 (link shows an early version) | Raspberry Pi, Pixhawk, MAVLink |
 
-## Otonom sistemler ve havacılık
+## Autonomous systems and aviation
 
-- **Yeni nesil İHA gövdesi:** kapalı gövdeli, 3B baskıya uygun tasarım (geliştiriliyor)
-- **Hava kalitesi ölçüm İHA'sı:** proje önerisi
-- **Uzaktan kumandalı uçak:** uçak tasarımı ve kontrol sistemi
+- **Next-generation UAV airframe:** enclosed, 3D-printable design (in development)
+- **Air quality monitoring UAV:** project proposal
+- **Remote-controlled airplane:** aircraft design and control system
 
-## Gömülü sistemler ve IoT
+## Embedded systems and IoT
 
-- **Bebek gözlem sistemi:** Raspberry Pi 5 ve Hailo ile tamamen yerel çalışan görüntü işleme (geliştiriliyor)
-- **Akıllı sera otomasyonu:** ESP32 ile izleme ve kontrol
-- **Sensör füzyonu:** birden çok sensör verisinin birleştirilmesi
-- **Haberleşme protokolü:** Raspberry Pi tabanlı
+- **Baby monitoring system:** fully local computer vision on Raspberry Pi 5 and Hailo (in development)
+- **Smart greenhouse automation:** monitoring and control with ESP32
+- **Sensor fusion:** combining data from multiple sensors
+- **Communication protocol:** based on Raspberry Pi
 
-## Robotik ve otomasyon
+## Robotics and automation
 
-- **Otonom al-bırak robot kolu:** açık kaynak BCN3D Moveo tabanlı, kamerayla parça algılama
-- **Servo motorlu robot kol:** çok eksenli kontrol
-- **Protez el:** yumuşak robotik tabanlı tasarım
-- **Mekatronik otomasyon yazılımları:** C# Windows Forms ile kontrol ve izleme
+- **Autonomous pick-and-place robot arm:** based on the open-source BCN3D Moveo, with camera-based part detection
+- **Servo robot arm:** multi-axis control
+- **Prosthetic hand:** soft robotics design
+- **Mechatronics automation software:** control and monitoring with C# Windows Forms
 
-## Yazılım, web ve mobil
+## Software, web and mobile
 
-- **Okul yönetim sistemi:** nöbet, yoklama ve ödev takibi (FastAPI, React, Firebase)
-- **Ozka IPTV Player:** Android ve iOS için oynatma listesi uygulaması (Flutter)
-- **Yüz tanıma uygulaması:** Python ile yüz tespiti ve tanıma
-- **Restoran web siteleri:** TypeScript ve Vite
+- **School management system:** duty rosters, attendance and homework tracking (FastAPI, React, Firebase)
+- **Ozka IPTV Player:** playlist player for Android and iOS (Flutter)
+- **Face recognition app:** face detection and recognition in Python
+- **Restaurant websites:** TypeScript and Vite
 
-## Oyun
+## Games
 
-- **Ada'nın Ötesinde:** 2D pixel art keşif ve yaşam oyunu (Godot, geliştiriliyor)
-- **Lava Stone:** iPhone ve iPad için 3B gladyatör oyunu (Godot, geliştiriliyor)
-- **Trafik Doktoru:** Cities: Skylines II için trafik iyileştirme modu (C#)
+- **Ada'nın Ötesinde:** 2D pixel art exploration and life game (Godot, in development)
+- **Lava Stone:** 3D gladiator game for iPhone and iPad (Godot, in development)
+- **Trafik Doktoru (Traffic Doctor):** traffic improvement mod for Cities: Skylines II (C#)
 
 ---
 
-Bağlantısı olmayan projelerin kodu herkese açık değil.
+Source code for projects without a link is not public.
