@@ -27,14 +27,14 @@ Elektronik ve Haberleşme Mühendisiyim. Gömülü Linux, edge AI, otonom sistem
 
 ## Robotik ve otomasyon
 
-- **Otonom al-bırak robot kolu:** açık kaynak BCN3D Moveo tabanlı, kamerayla parça algılama
+- **[Otonom al-bırak robot kolu](https://github.com/muozka/moveo-pick-and-place):** açık kaynak BCN3D Moveo tabanlı, kamerayla parça algılama
 - **Servo motorlu robot kol:** çok eksenli kontrol
 - **Protez el:** yumuşak robotik tabanlı tasarım
 - **Mekatronik otomasyon yazılımları:** C# Windows Forms ile kontrol ve izleme
 
 ## Yazılım, web ve mobil
 
-- **Okul yönetim sistemi:** nöbet, yoklama ve ödev takibi (FastAPI, React, Firebase)
+- **[Okul yönetim sistemi](https://github.com/muozka/school-management-system):** nöbet, yoklama ve ödev takibi (FastAPI, React, Firebase)
 - **Ozka IPTV Player:** Android ve iOS için oynatma listesi uygulaması (Flutter)
 - **Yüz tanıma uygulaması:** Python ile yüz tespiti ve tanıma
 - **Restoran web siteleri:** TypeScript ve Vite
@@ -47,4 +47,4 @@ Elektronik ve Haberleşme Mühendisiyim. Gömülü Linux, edge AI, otonom sistem
 
 ---
 
-Bağlantısı olmayan projelerin kodu herkese açık değil.
+Okul yönetim sisteminin ve bağlantısı olmayan projelerin kodu herkese açık değil.
